@@ -33,7 +33,7 @@ fi
 
 checkout \
     "betterleaks" \
-    "v1.8.1" \
+    "v2.0.0" \
     "https://github.com/betterleaks/betterleaks.git" \
     "${CACHE_DIR_PATH}"
 
@@ -47,7 +47,7 @@ exec_container \
     "git"
 
 for tag in ${tags}; do
-    if [ "${VERSION}" ] || is_ge_version "${tag}" "v1.8.1"; then
+    if [ "${VERSION}" ] || is_ge_version "${tag}" "v2.0.0"; then
         destdir="$(\
             checkout \
             "betterleaks" \
